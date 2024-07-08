@@ -2,7 +2,7 @@ Regex is useful but unintuitive for the uninitiated. Even those who are familiar
 
 This isn’t directly possible within LiveCode but there are websites that provide functions like this.
 
-The one I use and strongly recommend is [https://regex101.com/](https://regex101.com/)
+The one I use and strongly recommend is [https://regex101.com/](https://regex101.com/)  
 This is a great free site that allows you to test your regular expressions and show both the full matches and groups captured. It has great debugging features for regex. Hovering of each char in the regex shows a popover with its explanation and includes quick reference. 
 In short I can’t recommend this site enough.
 
