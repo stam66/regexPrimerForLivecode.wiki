@@ -1,4 +1,4 @@
-## A cheatsheet of regex codes
+## A cheatsheet of regex tokens
 #### Characters
 | Token   | Meaning                                               |
 | ------- | ----------------------------------------------------- |
