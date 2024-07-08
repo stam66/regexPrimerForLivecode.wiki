@@ -43,4 +43,4 @@ By default including whitespace within the regex expression is interpreted as `\
 By default, regex is “greedy”, meaning that it will match as many chars as possible within the expression.
 For example, in the source text  “aaaaaaaaaa”, the regex `a+` (one or more occurrences of ‘a’) will match `aaaaaaaaaa`. 
 
-However if made ungreedy: `(?-U)a+` regex will return the minimum number of chars found, and in the above example will return only `a`.
+However if made ungreedy: `(?-U)a+` regex will return the minimum number of chars found, and in the above example will match only `a`, the first char found.
