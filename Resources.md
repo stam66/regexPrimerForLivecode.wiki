@@ -11,4 +11,6 @@ While regex is fairly universal between languages there are many ‘dialects’ 
 There are many tutorials online, but many of them are complex and lengthy. Some of the more digestible ones:   
 [https://regexone.com/](https://regexone.com/)  
 [https://regexlearn.com/](https://regexlearn.com/) (note: javascript, so anything that uses the `/g` flag won’t work in LC)  
-[https://coderpad.io/blog/development/the-complete-guide-to-regular-expressions-regex/](https://coderpad.io/blog/development/the-complete-guide-to-regular-expressions-regex/)
+[https://coderpad.io/blog/development/the-complete-guide-to-regular-expressions-regex/](https://coderpad.io/blog/development/the-complete-guide-to-regular-expressions-regex/)  
+
+But lets start [getting into regex](Getting-into-regex)
