@@ -13,7 +13,12 @@
 | \\W     | A non-alphanumeric char (eg !/\\\*+)                  |
 | \\d     | A digit (0 - 9)                                       |
 | \\D     | A non-digit char                                      |
-| \\s     | A what space char (space, tab etc)                    |
+
+
+#### Whitespace
+| Token   | Meaning                                               |
+| ------- | ----------------------------------------------------- |
+| \\s     | Any whitespace char (space, tab etc)                    |
 | \\S     | A non-whitespace char (anything BUT a space, tab etc) |
 | \\n     | New line (LF)                                         |
 | \\r     | Carriage Return (CR)                                  |
