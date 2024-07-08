@@ -1,7 +1,7 @@
 ## Getting into regex
-The string to search for may just be the string literal itself. You can just search for `abcde` and it will find occurrences of this specific string. 
+The string to search for may just be the string literal itself. You can just search for `abcde` and it will find occurrences of this specific string. But what if you wanted to search a text for serial numbers that have a pre-defined pattern even though the string will vary?  
 
-But what if you wanted to search a text for serial numbers that have a pre-defined pattern even though the string will vary? For example a serial number may be a string string that starts with any 2 digits followed by a hyphen and followed 5 lower case chars. In 'pure' LiveCode this would likely need nested loops at a lot of code because we're searching for a pattern rather than string literal.
+For example, a serial number may be a string that starts with 2 digits followed by a hyphen and followed 5 lower case letters. In 'pure' LiveCode this would likely need nested loops at a lot of code because we're searching for a pattern rather than string literal.
 
 The corresponding regex would be: `(\d\d-\[a-z]\{5})` So you don't have to search for a specific string, you can search for anything that matches this pattern Clever stuff…
 
