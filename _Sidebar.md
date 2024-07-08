@@ -4,7 +4,7 @@
 - [Getting into regex](getting-into-regex)
 - [Metacharacters](Metacharacters)
 - [Regex cheatsheet](Regex-cheatsheet)
-- [Flags / Modifiers](Flangs-/-Modifiers)
+- [Flags / Modifiers](Flags)
 - [Lookarounds](lookarounds)
 - [matchText()](matchText())
 - [replaceText()](replaceText())
