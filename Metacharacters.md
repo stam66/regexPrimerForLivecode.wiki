@@ -21,7 +21,7 @@ The following tables lists all of them, summarises their use, and where to use. 
 | ?    | Matches preceding element 0 or 1 times    |                                        |
 | { }  | Replication                               |                                        |
 | -    | Indicates a range                         |                                        |
-| \\#  | comment                                   | Only if (?x) flag is set               |
+| #  | comment                                   | Only if (?x) flag is set               |
 
 
 
