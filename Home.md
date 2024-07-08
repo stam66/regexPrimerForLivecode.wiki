@@ -12,5 +12,6 @@ In LiveCode, regex is commonly used with the [matchText()](https://github.com/st
   
 ### Sections
 - [Resources](resources)
-- [Getting into regex](Getting into regex)
-- 
+- [Getting into regex](getting-into-regex)
+- [Metacharacters](Metacharacters)
+- [Regex cheat sheet](Regex-cheet-sheet)
