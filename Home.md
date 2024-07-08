@@ -1,4 +1,4 @@
-Welcome to the regexPrimerForLivecode!
+## About
 
 At first glance, a regex (regular expression) appears an incomprehensible collection of tokens and gobbledygook. Definitely not LiveCode-ish. Yet regex is incredibly useful and fast, and is practically universal across languages.
 
