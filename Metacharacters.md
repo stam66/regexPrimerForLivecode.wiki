@@ -15,7 +15,7 @@ The following tables lists all of them, summarises their use, and where to use. 
 | .    | Match any char except newline             | Unless (?s) flag is set                |
 | $    | End of string or line                     | Depending on if (?m) flag is set       |
 | |    | Or                                        |                                        |
-| ( )  | Group values or capture group             | Not inside a [ ]                       |
+| ( )  | Group values or capture group             |                        |
 | \*   | Matches preceding element 0 or more times |                                        |
 | +    | Matches preceding element 1 or more times |                                        |
 | ?    | Matches preceding element 0 or 1 times    |                                        |
