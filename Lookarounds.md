@@ -8,7 +8,7 @@ Lookbehinds are of the form `(?< )` with the \< followed by “=“ for positive
 Lookaheads are of the form `(? )` with the “?”  Followed by “=“ for positive and “!” for negative lookahead.
 
 A **positive lookbehind** identifies a pattern that is immediate preceded by the string literal and is denoted as `(?<= …)`
-For example, if the price of a product is `£500` but we want to match the integers only: `(?<=£)\d+`  matches `500`. This means that we are looking to match 1 or more (`+`) digits (`\d`) immediately proceeded by “£” .
+For example, if the price of a product is `£500` but we want to match the integers only: `(?<=£)\d+`  matches `500`. This means that we are looking to match 1 or more (`+`) digits (`\d`) immediately preceeded by “£” .
 
 A **negative lookbehind** identifies a pattern that is **not** preceded by a string literal) and is denoted as `(?<!...)`
 For example if we have a text `££500` and don’t want to match digits preceded by `££`: `(?<!££)\d+`
