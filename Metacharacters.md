@@ -23,3 +23,5 @@ The following tables lists all of them, summarises their use, and where to use. 
 | -    | Indicates a range                         |                                        |
 | \\#  | comment                                   | Only if (?x) flag is set               |
 
+
+See full [cheatsheet](#)
