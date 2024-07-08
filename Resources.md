@@ -6,7 +6,7 @@ The one I use and strongly recommend is [https://regex101.com/](https://regex101
 This is a great free site that allows you to test your regular expressions and show both the full matches and groups captured. It has great debugging features for regex. Hovering of each char in the regex shows a popover with its explanation and includes quick reference. 
 In short I can’t recommend this site enough.
 
-While regex is fairly universal between languages there are many ‘dialects’ that can differ in small number of features. LiveCode implements a PCRE-compatible library, which is mostly standard but for example there are small differences with JavaScript, which has a ‘global mode’ which PCRE does not. The` /g` or `(?g)` global mode flag modifier returns _all_ matches instead of just the first, but this is not possible in LiveCode as it’s based on PCRE which will always only return the first match).
+While regex is fairly universal between languages there are many ‘dialects’ that can differ in small number of features. LiveCode implements a PCRE-compatible library, which is mostly standard but for example there are small differences with JavaScript, which has a ‘global mode’ which PCRE does not. The `/g` or `(?g)` global mode flag modifier returns _all_ matches instead of just the first, but this is not possible in LiveCode as it’s based on PCRE which will always only return the first match).
 
 There are many tutorials online, but many of them are complex and lengthy. Some of the more digestible ones:   
 [https://regexone.com/](https://regexone.com/)  
