@@ -20,4 +20,4 @@ So the serial number regex above (`(\d\d-\[a-z]\{5})`) will find any 8-char stri
 - char 3 is a hyphen `-`
 - the next 5 chars `\{5}` are any lower case letter between a and z `\[a-z]\{5}`
 
-Typically a regular expression will be mostly tokens, sometimes with fragments of strings, with 1 or more capturing groups. A non-capturing group `(?: )` functions the same way but doesn't register as a match and is useful for identifying for patterns at the start and end the actual text being searched for.
+Typically a regular expression will be mostly tokens, sometimes with fragments of strings, with 1 or more capturing groups. A non-capturing group `(?: )` functions the same way but doesn't register as a match and is useful for identifying for patterns at the start and end the actual text being searched for.  
