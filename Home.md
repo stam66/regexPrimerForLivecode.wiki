@@ -2,7 +2,7 @@
 
 At first glance, a regex (regular expression) appears an incomprehensible collection of tokens and gobbledygook. Definitely not LiveCode-ish. Yet regex is incredibly useful and fast, and is practically universal across languages.
 
-Regex is a foreign and strange language to LiveCode and often ignored... 
+Regex is a foreign and strange language to LiveCode and often ignored...  
 But it's actually not that hard. Simply put, it is a text string that describes a _match pattern_ in text. The pattern to match may simply be the string literal to search for, but this adds nothing to the built in LiveCode functions.  
 
 Where regex shines is that it can define a pattern of text to find. This can be useful when wanting to find a serial number, formatted telephone numbers, emails and so on. It is also extremely useful in search for text where starting and ending anchors are known, but text between these can be anything.
