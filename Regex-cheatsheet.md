@@ -55,3 +55,12 @@
 | b     | Word boundary           |
 | B     | Not word boundary       |
 
+#### Flags / modifiers
+
+| Token | Meaning                                              |
+| ----- | ---------------------------------------------------- |
+| m     | Multiline mode `(?m)` affects `^` and `$`            |
+| s     | Singleline mode `(?s)` affects `.`                   |
+| i     | Case insensitive mode `(?i)` affects string literals |
+| x     | eXtended mode `(?x)` ignores white space in regex    |
+| -U    | Ungreedy mode `(?-U)`                                |
