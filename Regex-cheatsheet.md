@@ -4,8 +4,8 @@
 | ------- | ----------------------------------------------------- |
 | [abc]   | Set of characters to include in match                 |
 | [^abc]  | Set of characters to exclude from match               |
-| [a-z]   | Range of chars (case sensitive - lower case here)     |
-| [A-Z]   | Range of upper case chars                             |
+| [a-z]   | Range of lower case letters                           |
+| [A-Z]   | Range of upper case letters                           |
 | [a-zA-Z]| Any upper or lower case letter                        |
 | [0-9]   | Range of digits                                       |
 | .       | Any char (except \\n, unless flag set)                |
