@@ -16,9 +16,7 @@ This is a (comma-separated) list of variable names, each of which will correspon
 
 **phoneNumber** is a string that contains the formatted telephone number, in which groups of numbers are separated by hyphens and the first such group is the area code. We want to capture the area code and the actual number (which also contains a hyphen) into corresponding variables, so we need two capturing groups.
 
-The first capture group is `([0-9]+)`.  The match within this group evaluates to “1 or more digits between 0 and 9 and will match the area code
-
-The hyphen between the first and second capture groups is not within a capture group (parentheses) and will be ignored.
+The first capture group is `([0-9]+)`.  The match within this group evaluates to “1 or more digits between 0 and 9" and will match the area code. The hyphen `-` between the area code and the number is not captured, so although it matches, it will be ignored.
 
 The second capture group is `([0-9]+-[0-9]+)` which will match 1 of more numbers then a hyphen and then again 1 or more numbers, corresponding to the actual phone number.
 
