@@ -17,6 +17,6 @@ These can be combined. If we have a string `££500, £400` and only want to mat
 
 
 **Lookaheads** are similar:  
-**Positive lookahead:** `(?=…)`. **Example: **_Time: 3pm_. `\\d+(?=pm)` matches “3” (1 or more digits followed immediate by “pm”)
+**Positive lookahead:** `(?=…)`. **Example: **_Time: 3pm_. `\d+(?=pm)` matches “3” (1 or more digits followed immediate by “pm”)
 
 **Negative lookahead** `(?!…)` **Example: **_7 July,  9am_. `\d+(?!am)` matches “7” (1 or more digits NOT followed immediate by “am”)
