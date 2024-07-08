@@ -8,8 +8,9 @@
 | [A-Z]   | Range of upper case letters                           |
 | [a-zA-Z]| Any upper or lower case letter                        |
 | [0-9]   | Range of digits                                       |
-| .       | Any char (except \\n, unless flag set)                |
-| \\w     | An alphanumeric character (includes “\_”)             |
+| .       | Any char (except \n, unless flag set)                |
+| \|     | OR                                    |
+| \w     | An alphanumeric character (includes “\_”)             |
 | \\W     | A non-alphanumeric char (eg !/\\\*+)                  |
 | \\d     | A digit (0 - 9)                                       |
 | \\D     | A non-digit char                                      |
