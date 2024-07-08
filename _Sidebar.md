@@ -7,4 +7,4 @@
 - [Flags / Modifiers](Flangs-/-Modifiers)
 - [Lookarounds](lookarounds)
 - [matchText()](matchText())
-- [replaceText())(replaceText())
+- [replaceText()](replaceText())
