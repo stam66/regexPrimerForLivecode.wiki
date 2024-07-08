@@ -7,7 +7,7 @@ Weird because it doesn’t returns the matches, it returns a boolean indicating 
 To access matched strings, you use the optional `foundTextVarsList`.  
 This is a (comma-separated) list of variable names, each of which will correspond to each capture group `(…)` with the matched text.
 
-**Note: **regex by default is case sensitive (can be changed by adding `?i` to the start of the regex to make it case-insensitive. And Of course, any regex tokens that are part of the string to replace need to be escaped with a backslash. Also, contrary to what the Dictionary suggests, if using strict compilation you need to declare the variables listed in the _foundTextVarsList_ block
+**Note:** regex by default is case sensitive (can be changed by adding `?i` to the start of the regex to make it case-insensitive. And Of course, any regex tokens that are part of the string to replace need to be escaped with a backslash. Also, contrary to what the Dictionary suggests, if using strict compilation you need to declare the variables listed in the _foundTextVarsList_ block
 
 
 ### Example 
