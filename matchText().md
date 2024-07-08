@@ -10,7 +10,7 @@ This is a (comma-separated) list of variable names, each of which will correspon
 **Note: **regex by default is case sensitive (can be changed by adding `?i` to the start of the regex to make it case-insensitive. And Of course, any regex tokens that are part of the string to replace need to be escaped with a backslash. Also, contrary to what the Dictionary suggests, if using strict compilation you need to declare the variables listed in the _foundTextVarsList_ block
 
 
-##### Example 
+### Example 
 (Taken from the dictionary)
 `matchText(phoneNumber,"([0-9]+)-([0-9]+-[0-9]+)",areaCode,phone)`
 
