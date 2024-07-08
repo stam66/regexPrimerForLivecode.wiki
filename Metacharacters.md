@@ -24,4 +24,4 @@ The following tables lists all of them, summarises their use, and where to use. 
 | \\#  | comment                                   | Only if (?x) flag is set               |
 
 
-See [full cheatsheet](regex-cheet-sheet)
+See [full cheatsheet](regex-cheatsheet)
