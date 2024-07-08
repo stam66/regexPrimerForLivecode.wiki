@@ -1,0 +1,57 @@
+## A cheatsheet of regex codes
+#### Characters
+| Token   | Meaning                                               |
+| ------- | ----------------------------------------------------- |
+| [abc]   | Set of characters to include in match                 |
+| [^abc]  | Set of characters to exclude from match               |
+| [a-z]   | Range of chars (case sensitive - lower case here)     |
+| [A-Z]   | Range of upper case chars                             |
+| [a-zA-Z]| Any upper or lower case letter                        |
+| [0-9]   | Range of digits                                       |
+| .       | Any char (except \\n, unless flag set)                |
+| \\w     | An alphanumeric character (includes “\_”)             |
+| \\W     | A non-alphanumeric char (eg !/\\\*+)                  |
+| \\d     | A digit (0 - 9)                                       |
+| \\D     | A non-digit char                                      |
+| \\s     | A what space char (space, tab etc)                    |
+| \\S     | A non-whitespace char (anything BUT a space, tab etc) |
+| \\n     | New line (LF)                                         |
+| \\r     | Carriage Return (CR)                                  |
+| \\R     | Any line ending (CRLF/LF/any)                         |
+| \\t     | Tab                                                   |
+
+#### Groups
+| Token  | Meaning                                     |
+| ------ | ------------------------------------------- |
+| ( )    | Group (group / capture)                     |
+| (?: )  | Non-capturing group                         |
+| \\1    | Reference a group                           |
+| (?\> ) | Atomic group (not described in this primer) |
+
+#### Repetions and options
+| Token | Meaning                                                   |
+| ----- | --------------------------------------------------------- |
+| \*    | 0 or more of the previous char                            |
+| +     | 1 or more of the previous char                            |
+| ?     | Optional char (zero or 1 of the previous char)            |
+| |     | An OR statement (x|y) = x or y                            |
+| {x}   | Repetition exactly x times: a{3} matches “aaa”            |
+| {x,y} | Repetition between x and y times a{1,2} matches “a”, “aa” |
+| {x,}  | Repetition of at least x times                            |
+
+#### Lookarounds
+| Token       | Meaning             |
+| ----------- | ------------------- |
+| (?\<=  )    | Positive lookbehind |
+| (?\<!    )  | Negative lookbehind |
+| (?=     )   | Positive lookahead  |
+| (?!       ) | Negative lookahead  |
+
+#### Anchors
+| Token | Meaning                 |
+| ----- | ----------------------- |
+| ^     | Start of line or string |
+| $     | End of line or string   |
+| b     | Word boundary           |
+| B     | Not word boundary       |
+
