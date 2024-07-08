@@ -3,4 +3,4 @@
 - [Resources](resources)
 - [Getting into regex](getting-into-regex)
 - [Metacharacters](Metacharacters)
-- [Regex cheat sheet](Regex-cheatsheet)
+- [Regex cheatsheet](Regex-cheatsheet)
