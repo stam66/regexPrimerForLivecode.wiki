@@ -13,3 +13,4 @@ While there are a great many tokens that can be used, most of the time only a sm
 
 In LiveCode, regex is commonly used with the [matchText()](matchText()) and [replaceText()](replaceText()) functions. LiveCode's API documentation in the Dictionary has these covered, but the mini-language of regex, not so much.  
   
+For a regex IDE and tutorials, see the [resources](Resources) section
