@@ -8,4 +8,9 @@ Being able to search for a pattern is the clever bit, and to do this, regex uses
 
 While there are a great many tokens that can be used, most of the time only a small subset is needed and knowing a few of these immediately adds immense value.
 
-In LiveCode, regex is commonly used with the [matchText()](https://github.com/stam66/regexPrimerForLivecode/wiki/Home/_edit#) and [replaceText()](https://github.com/stam66/regexPrimerForLivecode/wiki/Home/_edit#) functions. LiveCode's API documentation in the Dictionary has these covered, but the mini-language of regex, not so much.
+In LiveCode, regex is commonly used with the [matchText()](https://github.com/stam66/regexPrimerForLivecode/wiki/Home/_edit#) and [replaceText()](https://github.com/stam66/regexPrimerForLivecode/wiki/Home/_edit#) functions. LiveCode's API documentation in the Dictionary has these covered, but the mini-language of regex, not so much.  
+  
+### Sections
+- [Resources](resources)
+- [Getting into regex](Getting into regex)
+- 
