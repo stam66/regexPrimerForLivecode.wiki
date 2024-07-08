@@ -13,7 +13,7 @@ The following tables lists all of them, summarises their use, and where to use. 
 | ^    | Negaties character set                    | Inside a [ ]                           |
 | [ ]  | character list // class                   | Not inside a [ ]                       |
 | .    | Match any char except newline             | Unless (?s) flag is set                |
-| $    | End of string or line                     | Depending on if (?m) flat is set       |
+| $    | End of string or line                     | Depending on if (?m) flag is set       |
 | |    | Or                                        |                                        |
 | ( )  | Group values or capture group             | Not inside a [ ]                       |
 | \*   | Matches preceding element 0 or more times |                                        |
