@@ -4,7 +4,7 @@ Regex allows changing some flags to modify its default behaviours.
   
 Flags are typically set at the start of the regex expression with `(? )`, prepending the actual regex.
 Multiple modifiers can be included, eg `(?msix)` 
-Modifiers can be switched of the with the minus sign `-` : Anything to the right of this is switched off,  anything to the left is switched off. It is common that at least one of the modes will be set at the start of the regex expression.
+Modifiers can be switched of the with the minus sign `-` : Anything to the right of this is switched off,  anything to the left is switched on. It is common that at least one of the modes will be set at the start of the regex expression.
 
 #### Case insensitive `i`
 By default, regex is case-sensitive, i.e. the expression will match only for the case specified
