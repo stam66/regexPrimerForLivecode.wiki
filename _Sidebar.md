@@ -5,6 +5,7 @@
 - [Metacharacters](Metacharacters)
 - [Regex cheatsheet](Regex-cheatsheet)
 - [Character classes](Character-classes)
+- [Repetitions](Repetitions)
 - [Flags / Modifiers](Flags)
 - [Lookarounds](Lookarounds)
 - [matchText()](matchText())
