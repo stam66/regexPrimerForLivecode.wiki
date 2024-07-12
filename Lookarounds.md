@@ -9,7 +9,7 @@
 
 Regex implements a few different ways of identifying start- and end-anchors for strings. One way to do this is with non-capturing groups (?: ). If there is a known string literal that precedes or follows the string we’re attempting to match,  _lookarounds_ identify string literals immediate preceding or following the string to match.
 
-Lookarounds can either be a  **lookbehind**, which identifies a string literal preceding the intended match, or a**lookahead**which  describes the string literal that immediate follows the intended match.
+Lookarounds can either be a  **lookbehind**, which identifies a string literal preceding the intended match, or a **lookahead**which  describes the string literal that immediate follows the intended match.
 
 Lookarounds can either be *positive*, meaning the string literal used must be present,  or *negative*, meaning the string literal used must _not_ be present. 
 Lookbehinds are of the form `(?< )` with the \< followed by “=“ for positive and “!”  for negative. 
