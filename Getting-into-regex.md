@@ -1,25 +1,38 @@
-## Getting into regex
-The string to search for may just be the string literal itself. You can just search for `abcde` and it will find occurrences of this specific string. But what if you wanted to search a text for serial numbers that have a pre-defined pattern even though the string will vary?  
+## Getting into regexm
+Everything in regex is just a char - except for some chars that have special meaning: [metacharacters](#metacharacters "Metacharacters").
+A regex pattern to match can just be a string literal  but will usually will consist mostly of the metacharacters.
 
-For example, a serial number may be a string that starts with 2 digits followed by a hyphen and followed 5 lower case letters. In 'pure' LiveCode this would likely need nested loops at a lot of code because we're searching for a pattern rather than string literal.
+Metacharacters provide a way to abstract characters within the regex to describe characters to include or exclude, or boundaries to match within. Other metacharacters can [change default some regex behaviour,](#) define capture and non-capture groups and “lookarounds” that check for the patterns before and after the text we’re attempting to match. 
 
-The corresponding regex would be: `(\d\d-\[a-z]\{5})` So you don't have to search for a specific string, you can search for anything that matches this pattern Clever stuff…
+[List of Metacharacters](#)  
+[Cheatsheet for common regex metacharacters by group](#)  
 
-### Operators (tokens)
-Tokens can be non-letter chars, such as `. + \/ (\[])`. If the pattern searched for includes one of these tokens it is escaped with a slash. For example, if the match should contain a period `.` , the query would note this as `\.`., because `.` in regex mans “any char”, whereas `\.` is the string literal for period. 
+It is valid to just enter a string literal to search for, eg if searching for the string “abcde" within a text, the regex could just be `abcde`.
 
-Letters are also used as tokens, escaped with a backslash. By and large, a lower case letter signifies an inclusion, whereas upper case letters signify exclusion. For example `\d` signifies any char that is a digit, whereas `\D` signifies any char that is not a digit. 
+To utilise regex’s strength of describing a specific pattern to match, we recreate the pattern using as many metacharacters as possible so that it is generalisable within the desired constraints. It is often a stepwise process to ensure that the pattern is actually matched and that there are no false positives.
 
-Within a match, multiple matches can be identified if desired. In the regex query, the sub-matches are surrounded by parentheses () - these are called _capturing groups_. Capturing groups are essential for the matchText() function in LiveCode. 
+**Example:**
+Take a serial number format in the form of _61-affde_.  
+This is two digits followed by a hyphen, followed by 5 lower case chars. By describing this we can find any serial number that follows this format.  
+The corresponding regex could be: `(\d\d-[a-z]{5})`, where
+1. char 1 is any digit between 0 and 9 `\d`
+2. char 2 is any digit between 0 and 9 `\d`
+3. char 3 is a hyphen `-`
+4. the next 5 chars `{5}` are any lower case letter between a and z `[a-z]{5}`
+5. The whole match is within parentheses `( )` to make this is a capture group
 
-A specific char can be in a range of chars. Ranges are defined by square brackets [] - to exclude a range prefix it with ^ .
 
-So the serial number regex above (`(\d\d-\[a-z]\{5})`) will find any 8-char string where
-- char 1 is any digit between 0 and 9 `\d`
-- char 2 is any digit between 0 and 9 `\d`
-- char 3 is a hyphen `-`
-- the next 5 chars `\{5}` are any lower case letter between a and z `\[a-z]\{5}`
+### [Metacharacters](#metacharacters "Metacharacters")
+These can be non-letter chars, such as `. + \/ (\[])`. If the pattern searched for includes one of these tokens it is escaped with a slash. For example, if the match should contain a period `.` , the query would note this as `\.`., because `.` is the regex wildcard for  “any char”, whereas `\.` is the string literal for period. 
 
-Typically a regular expression will be mostly tokens, sometimes with fragments of strings, with 1 or more capturing groups. A non-capturing group `(?: )` functions the same way but doesn't register as a match and is useful for identifying for patterns at the start and end the actual text being searched for.  
+Letters are also used as tokens, escaped with a backslash. In general, lower case letters signify inclusion, whereas upper case letters signify exclusion.  
+For example `\d` signifies any char that _is_ a digit, whereas `\D` signifies any char that _is not_ a digit.  
 
-There are a lot of tokens that are not string literals. To understand them, first look at the [metacharacters](Metacharacters)
+A specific char can be in a range of chars. Ranges are defined by square brackets [ ] - to exclude a range prefix it with ^ , eg `[^abcde]` which is regex for any char _except_ a, b, c, d or e.  
+
+Within a match, multiple matches can be identified if desired. In the regex query, the sub-matches are surrounded by parentheses ( ) - these are called _capturing groups_. Capturing groups are essential for the matchText( ) function in LiveCode.  
+
+Typically a regular expression will be mostly tokens, sometimes with fragments of strings, with 1 or more capturing groups. A non-capturing group `(?: )` functions the same way but doesn't register as a match and is useful for identifying for patterns at the start and end the actual text being searched for.  [Lookarounds](#) are used to describe string literals (not patterns) that appear before and/or after the string we are trying to match.
+
+[List of Metacharacters](#)  
+[Cheatsheet for common regex metacharacters by group](#)  
