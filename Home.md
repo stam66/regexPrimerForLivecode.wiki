@@ -1,5 +1,5 @@
 ## Introduction
-LiveCode provides search and replace functions, but these are predicated on the string being searched for being known. Where that isn’t the case LiveCode provides regex-based functions.
+LiveCode provides search and replace functions, but these are predicated on the string being searched for being known. Where that isn’t the case, LiveCode provides regex-based functions.
 
 Regex refers to searching for a _pattern_ of text rather than a string - for example an email, a telephone, or even the area code from the telephone number. And that’s exactly what regex is - a string that describes a specific _pattern_ of text. 
 
