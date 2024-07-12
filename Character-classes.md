@@ -14,7 +14,7 @@
 | \\d     | A digit (0 - 9)                                       |
 | \\D     | A non-digit char                                      |
 
-Often there is a need to restrict options to a few letters, case numbers and so on. `[ ]` defines the valid options, `[^ ]` defines invalid options.  
+Pattern searches can restrict to a few letters, case, digits and so on. `[ ]` defines the valid options, `[^ ]` defines invalid options.  
 A range is described with the metacharacter `-`.  
 Cases sensitive by default.  
 
@@ -40,4 +40,4 @@ Examples
 | \\R     | Any line ending (CRLF/LF/any)                         |
 | \\t     | Tab                                                   |
 
-Frequently, character class metacharacters will be followed by a replication metachar (eg `*` for zero or more, `+` for 1 or more, see The section "Replication" for more detail.
+Character class metacharacters are often followed by a repetition metachars (eg `*` for zero or more, `+` for 1 or more, see The section "Repetition" for more detail.
