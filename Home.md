@@ -1,7 +1,7 @@
 ## Introduction
 LiveCode provides search and replace functions, but these are predicated on the string being searched for being known. Where that isn’t the case, LiveCode provides regex-based functions.
 
-Regex refers to searching for a _pattern_ of text rather than a specific string - for example an email, a telephone, or even the area code from the telephone number. And that’s exactly what regex is - a string that describes a specific _pattern_ of text. 
+Regex refers to searching for a _pattern_ of text rather than a specific string - for example an email, a telephone, or even the area code from the telephone number. Regex is a string that describes a specific _pattern_ of text. 
 
 At first glance regex can seem impenetrable because the syntax is extremely laconic and definitely un-LiveCode-ish. Operators (metacharacters) are usually 1 or 2 chars and it’s possible to generate rather bewildering regex. 
 
