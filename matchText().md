@@ -1,22 +1,25 @@
 ## matchText()
 `matchText(<string>, <regularExpression> [, <foundTextVarsList>])`
 
-This is a weird but useful LiveCode function. 
-Weird because it doesn’t returns the matches, it returns a boolean indicating if the search was successful. 
+This function does not return the matches, but a boolean describing if a match was found.
 
-To access matched strings, you use the optional `foundTextVarsList`.  
-This is a (comma-separated) list of variable names, each of which will correspond to each capture group `(…)` with the matched text.
+To access matched strings, use the optional `foundTextVarsList`.  
+This is a comma-separated list of variable names, each of which will correspond to each capture group `( )` within the matched text.
 
-**Note:** regex by default is case sensitive (can be changed by adding `?i` to the start of the regex to make it case-insensitive. And Of course, any regex tokens that are part of the string to replace need to be escaped with a backslash. Also, contrary to what the Dictionary suggests, if using strict compilation you need to declare the variables listed in the _foundTextVarsList_ block
+[Modifiers](#) may be needed (eg case sensitivity)
+**Note:** Contrary to what the Dictionary suggests, if using _strict compilation_ in LC,  you need to declare the variables listed in the _foundTextVarsList_ block before usage.
 
 
 ### Example 
-(Taken from the dictionary)
+Taken from the Dictionary:
 `matchText(phoneNumber,"([0-9]+)-([0-9]+-[0-9]+)",areaCode,phone)`
 
+The regex used has 2 capture groups which will map to the two variables named.
 **phoneNumber** is a string that contains the formatted telephone number, in which groups of numbers are separated by hyphens and the first such group is the area code. We want to capture the area code and the actual number (which also contains a hyphen) into corresponding variables, so we need two capturing groups.
 
-The first capture group is `([0-9]+)`.  The match within this group evaluates to “1 or more digits between 0 and 9" and will match the area code. The hyphen `-` between the area code and the number is not captured, so although it matches, it will be ignored.
+The first capture group is `([0-9]+)`.  The match within this group evaluates to “1 or more digits between 0 and 9 and will match the area code.  
+
+The hyphen between the first and second capture groups is not within a capture group (parentheses) and will be ignored.  
 
 The second capture group is `([0-9]+-[0-9]+)` which will match 1 of more numbers then a hyphen and then again 1 or more numbers, corresponding to the actual phone number.
 
