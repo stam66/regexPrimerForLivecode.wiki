@@ -15,4 +15,4 @@ Regex is more or less a universal format, which means the solutions for almost a
 
 Within LiveCode, a regex pattern is passed as a parameter to match and replace functions.
 Most commonly used are  [`matchText()`](#) and [`replaceText()`](#) functions. 
-[`matchChunk()`](#) is another LC function that takes regex as an argument and returns the start and end offsets for matched patterns. The 
+[`matchChunk()`](#) is another LC function that takes regex as an argument and returns the start and end offsets for matched patterns.
