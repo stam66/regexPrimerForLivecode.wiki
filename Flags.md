@@ -1,6 +1,13 @@
 ## Flags / Modifiers
+| Token | Meaning                                              |
+| ----- | ---------------------------------------------------- |
+| m     | Multiline mode `(?m)` affects `^` and `$`            |
+| s     | Singleline mode `(?s)` affects `.`                   |
+| i     | Case insensitive mode `(?i)` affects string literals |
+| x     | eXtended mode `(?x)` ignores white space in regex    |
+| -U    | Ungreedy mode `(?-U)`                                |
 
-Regex allows changing some flags to modify its default behaviours.  
+Regex allows changing some flags to modify some default behaviours.  
   
 Flags are typically set at the start of the regex expression with `(? )`, prepending the actual regex.
 Multiple modifiers can be included, eg `(?msix)` 
@@ -10,7 +17,7 @@ Modifiers can be switched of the with the minus sign `-` : Anything to the right
 #### Case insensitive `i`
 By default, regex is case-sensitive, i.e. the expression will match only for the case specified
 To match for any case (ie the lower case string literals match upper case string literals in source text) the modifier `(?i)` is prepended to the regex expression (the i means case **i**nsensitive).  
-For example, `(?i)Sunday` will match “Sunday”, “sunday” or “sunDay”
+For example, `(?i)Sunday` will match “Sunday”, “sunday” or “sunDay”. Without this `Sunday` would only match "Sunday".
   
   
 #### Multiline `m` 
@@ -29,7 +36,8 @@ Therefore the regex `(?m)b$` will match the last char of *every line* in the abo
   
   
 #### SingleLine `s`
-Contrary to what the name suggests, this is not the opposite of  multiline above. Multiline affects the `^` and `$` notation where as singleline affects the `.` metacharacter.
+Contrary to what the name suggests, this is not the opposite of  multiline above.  
+Multiline affects the `^` and `$` notation where as singleline affects the `.` metacharacter.
 
 By default `.` matches any character *except* a newline. So this will fail if the match you are attempting spans several line endings.
 
@@ -44,4 +52,4 @@ By default including whitespace within the regex expression is interpreted as `\
 By default, regex is “greedy”, meaning that it will match as many chars as possible within the expression.
 For example, in the source text  “aaaaaaaaaa”, the regex `a+` (one or more occurrences of ‘a’) will match `aaaaaaaaaa`. 
 
-However if made ungreedy: `(?-U)a+` regex will return the minimum number of chars found, and in the above example will match only `a`, the first char found.
+If made ungreedy: `(?-U)a+` regex will return the _minimum_ number of chars found, and in the above example will match only `a`, the first char found.
