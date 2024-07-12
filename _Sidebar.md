@@ -8,3 +8,4 @@
 - [Lookarounds](Lookarounds)
 - [matchText()](matchText())
 - [replaceText()](replaceText())
+- [matchChunk()](matchChunk())
