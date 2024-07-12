@@ -1,5 +1,5 @@
 ## Sections
-- [About](Home)
+- [Intro](Home)
 - [Resources](resources)
 - [Getting into regex](getting-into-regex)
 - [Metacharacters](Metacharacters)
