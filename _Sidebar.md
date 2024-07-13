@@ -1,5 +1,5 @@
 ## Sections
-- [Regex](Home)
+- ### [Regex](Home)
   - [Resources](resources)
   - [Getting into regex](getting-into-regex)
   - [Metacharacters](Metacharacters)
@@ -8,7 +8,7 @@
   - [Repetitions](Repetitions)
   - [Lookarounds](Lookarounds)
   - [Flags / Modifiers](Flags)
-- [LiveCode handlers](LiveCode-handlers)
+- ### [LiveCode handlers](LiveCode-handlers)
   - [matchText()](matchText())
   - [replaceText()](replaceText())
   - [matchChunk()](matchChunk())
