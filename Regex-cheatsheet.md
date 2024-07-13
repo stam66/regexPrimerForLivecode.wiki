@@ -31,7 +31,10 @@
 | ------ | ------------------------------------------- |
 | ( )    | Group (group / capture)                     |
 | (?: )  | Non-capturing group                         |
-| \\1    | Reference a group                           |
+| (?# )  | Comment                                     |
+| (?\| ) | Reset duplicate subgroup ID                |
+| (\\# ) | Reference a capture group (# is an integer) |
+| (?'name') | A group referenced by name. 'name' = `\k` |
 | (?\> ) | Atomic group                                |
 
 #### Repetions
