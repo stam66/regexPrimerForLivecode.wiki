@@ -16,7 +16,7 @@
 | \\D     | A non-digit char                                      |
 
 
-#### [Whitespace](Character-classes)
+#### [Whitespace](Character-classes#Whitespace)
 | Token   | Meaning                                               |
 | ------- | ----------------------------------------------------- |
 | \\s     | Any whitespace char (space, tab etc)                    |
