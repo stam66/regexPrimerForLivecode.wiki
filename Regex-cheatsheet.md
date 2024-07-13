@@ -59,7 +59,7 @@
 | Token | Meaning                 |
 | ----- | ----------------------- |
 | ^     | Start of line or string [see Flags](Flags#Multiline-m) |
-| $     | End of line or string   [see Flags](Flags)|
+| $     | End of line or string   [see Flags](Flags#Multiline-m)|
 | b     | Word boundary           |
 | B     | Not word boundary       |
 
