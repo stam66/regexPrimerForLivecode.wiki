@@ -21,6 +21,7 @@ The corresponding regex could be: `(\d\d-[a-z]{5})`, where
 4. the next 5 chars `{5}` are any lower case letter between a and z `[a-z]{5}`
 5. The whole match is within parentheses `( )` to make this is a capture group
 
+Frequently matches will be made using a combination of string literals and metacharacters.
 
 ---
 [Metacharacters](Metacharacters) can be non-letter chars, such as `. + \/ (\[])`. If the pattern searched for includes one of these tokens it is escaped with a slash. For example, if the match should contain a period `.` , the query would note this as `\.`., because `.` is the regex wildcard for  “any char”, whereas `\.` is the string literal for period. 
