@@ -37,7 +37,7 @@
 | (?'name') | A group referenced by name. 'name' = `\k` |
 | (?\> ) | Atomic group                                |
 
-#### Repetions
+#### [Repetions](Repetitions)
 | Token | Meaning                                                   |
 | ----- | --------------------------------------------------------- |
 | \*    | 0 or more of the previous char                            |
@@ -47,7 +47,7 @@
 | {x,y} | Repetition between x and y times a{1,2} matches “a”, “aa” |
 | {x,}  | Repetition of at least x times                            |
 
-#### Lookarounds
+#### [Lookarounds](Lookarounds)
 | Token       | Meaning             |
 | ----------- | ------------------- |
 | (?\<=  )    | Positive lookbehind |
@@ -63,7 +63,7 @@
 | b     | Word boundary           |
 | B     | Not word boundary       |
 
-#### Flags / modifiers
+#### [Flags / modifiers](Flags)
 
 | Token | Meaning                                              |
 | ----- | ---------------------------------------------------- |
