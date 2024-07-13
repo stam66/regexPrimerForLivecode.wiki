@@ -14,5 +14,5 @@ This may seem overly complex and that a simpler validation could be done using L
 Regex is more or less a universal format, which means the solutions for almost any pattern to search for are available online. The only caution is that there are a few different “flavours” of regex that may have a small number of differences and some regex may need modification to work with LiveCode, which implements the PCRE flavour of regex.
 
 Within LiveCode, a regex pattern is passed as a parameter to match and replace functions.
-Most commonly used are  [`matchText()`](#) and [`replaceText()`](#) functions. 
+Most commonly used are  [`matchText()`](#) and [`replaceText()`](#) functions.  
 [`matchChunk()`](#) is another LC function that takes regex as an argument and returns the start and end offsets for matched patterns.
