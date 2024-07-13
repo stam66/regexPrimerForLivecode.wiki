@@ -32,7 +32,7 @@
 | ( )    | Group (group / capture)                     |
 | (?: )  | Non-capturing group                         |
 | \\1    | Reference a group                           |
-| (?\> ) | Atomic group (not described in this primer) |
+| (?\> ) | Atomic group                                |
 
 #### Repetions
 | Token | Meaning                                                   |
