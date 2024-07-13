@@ -23,7 +23,7 @@ The corresponding regex could be: `(\d\d-[a-z]{5})`, where
 
 
 ---
-[Metacharacters]("Metacharacters") can be non-letter chars, such as `. + \/ (\[])`. If the pattern searched for includes one of these tokens it is escaped with a slash. For example, if the match should contain a period `.` , the query would note this as `\.`., because `.` is the regex wildcard for  “any char”, whereas `\.` is the string literal for period. 
+[Metacharacters](Metacharacters) can be non-letter chars, such as `. + \/ (\[])`. If the pattern searched for includes one of these tokens it is escaped with a slash. For example, if the match should contain a period `.` , the query would note this as `\.`., because `.` is the regex wildcard for  “any char”, whereas `\.` is the string literal for period. 
 
 Letters are also used as tokens, escaped with a backslash. In general, lower case letters signify inclusion, whereas upper case letters signify exclusion.  
 For example `\d` signifies any char that _is_ a digit, whereas `\D` signifies any char that _is not_ a digit.  
