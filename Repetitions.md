@@ -17,4 +17,4 @@ end if
 ```
 - `repetitions?` matches both "repetition" and "repetitions"
 - `ma{1,4}n` matches "man", "maan", "maaan" and "maaaan"
-- `Hello{1,}` matches both "Hello" and "Helloooooooooooo"
+- `Hello{1,}` matches both "Hello" as well as "Helloooooooooooo"
