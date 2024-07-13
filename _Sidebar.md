@@ -6,6 +6,7 @@
   - [Regex cheatsheet](Regex-cheatsheet)
   - [Character classes](Character-classes)
   - [Repetitions](Repetitions)
+  - [Groups](Groups)
   - [Lookarounds](Lookarounds)
   - [Flags / Modifiers](Flags)
 - ### [LiveCode handlers](LiveCode-handlers)
