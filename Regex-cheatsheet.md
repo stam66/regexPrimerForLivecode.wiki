@@ -1,5 +1,5 @@
 ## A cheatsheet of regex tokens
-#### Characters
+#### [Characters](Character-classes)
 | Token   | Meaning                                               |
 | ------- | ----------------------------------------------------- |
 | [abc]   | Set of characters to include in match                 |
@@ -16,7 +16,7 @@
 | \\D     | A non-digit char                                      |
 
 
-#### Whitespace
+#### [Whitespace](Character-classes)
 | Token   | Meaning                                               |
 | ------- | ----------------------------------------------------- |
 | \\s     | Any whitespace char (space, tab etc)                    |
@@ -26,7 +26,7 @@
 | \\R     | Any line ending (CRLF/LF/any)                         |
 | \\t     | Tab                                                   |
 
-#### Groups
+#### [Groups](Groups)
 | Token  | Meaning                                     |
 | ------ | ------------------------------------------- |
 | ( )    | Group (group / capture)                     |
