@@ -26,7 +26,8 @@ Examples
 - `[A-Z]` is regex for "any uppercase char", `[a-zA-Z]` means "any upper or lower case char". Case sensitivity can be modified - see "Flags"
 - `[3-8]` is regex for "a char that is a digit the the value 3,4,6,7 or 8". `[0-9]` is any digit, equivalent to `\d`
 - `[a-zA-Z0-9]` is regex for any alphanumeric char, excluding `_`. 
-- `\w` is a "word" char which is an alphanumeric char and the char "_", equivalent to `[a-zA-Z0-9_]`. `\W` is a non-word-char, i.e. any char that isn't a `\w`.
+- `\w` is a "word" char which is an alphanumeric char and the char "_", equivalent to `[a-zA-Z0-9_]`. 
+- `\W` is a non-word-char, i.e. any char that isn't a `\w`.
 - `a|x` is regex for "a char that is either 'a' or 'x'". i.e.: in the string "y or x, pick one!" `a|x` will match the "x".
 
 
