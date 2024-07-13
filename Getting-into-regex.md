@@ -33,6 +33,3 @@ A specific char can be in a range of chars. Ranges are defined by square bracket
 Within a match, multiple matches can be identified if desired. In the regex query, the sub-matches are surrounded by parentheses ( ) - these are called _capturing groups_. Capturing groups are essential for the matchText( ) function in LiveCode.  
 
 Typically a regular expression will be mostly tokens, sometimes with fragments of strings, with 1 or more capturing groups. A non-capturing group `(?: )` functions the same way but doesn't register as a match and is useful for identifying for patterns at the start and end the actual text being searched for.  [Lookarounds](#) are used to describe string literals (not patterns) that appear before and/or after the string we are trying to match.
-
-[List of Metacharacters](#)  
-[Cheatsheet for common regex metacharacters by group](#)  
