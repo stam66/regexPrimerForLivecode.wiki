@@ -58,8 +58,8 @@
 #### Anchors
 | Token | Meaning                 |
 | ----- | ----------------------- |
-| ^     | Start of line or string |
-| $     | End of line or string   |
+| ^     | Start of line or string [see Flags](Flags) |
+| $     | End of line or string   [see Flags](Flags)|
 | b     | Word boundary           |
 | B     | Not word boundary       |
 
