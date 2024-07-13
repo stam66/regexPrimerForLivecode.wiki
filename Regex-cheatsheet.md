@@ -58,7 +58,7 @@
 #### Anchors
 | Token | Meaning                 |
 | ----- | ----------------------- |
-| ^     | Start of line or string [see Flags](Flags) |
+| ^     | Start of line or string [see Flags](Flags#Multiline) |
 | $     | End of line or string   [see Flags](Flags)|
 | b     | Word boundary           |
 | B     | Not word boundary       |
