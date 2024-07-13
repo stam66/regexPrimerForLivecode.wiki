@@ -3,7 +3,7 @@
 | ( )    | Group (group / capture)                     |
 | (?: )  | Non-capturing group                         |
 | (?# )  | Comment                                     |
-| (?| )  | Reset duplicate subgroup ID                 |
+| (?\| )  | Reset duplicate subgroup ID                 |
 | (\# )  | Reference a capture group (# is an integer) |
 | (?\> ) | Atomic group                                |
 
