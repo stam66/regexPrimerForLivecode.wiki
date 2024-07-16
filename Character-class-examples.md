@@ -2,15 +2,13 @@ In the examples below, the source text to match regex to is block-quoted.
 > This is a source text to make matches in
 
 ### String literals
-> abc  
-> abide  
-> xyzabcdef  
+> **abc**  
+> **abc**de  
+> xyz**abc**def  
 
 to match the string "abc" the regex will simply be `abc`
-the regex `abc` will match **abc**, **abc**de, xyz**abc**def
 
-
-### `\d` Any digit (0-9)
+### Any digit (0-9) `\d` 
 > abc**123**xyz  
 > define "**123**"  
 > var g = **123**;  
@@ -52,3 +50,8 @@ To exclude matches by 'banning' chars from a match put them in a `[^ ]` characte
 > bar ber bir bor bur
 
 To match only "bar", "bir" and "bur" but not "ber" or "bor" the regex could be `b[^eo]r`, i.e. a "b" followed by any char _except_ for an "e" or and "o" and then followed by an "r"
+
+
+### Letter range `[a-z]`
+> abcd**efghijklmno**pqrstuvwxyz
+to match all letters between e and o inclusive the regex is `[e-o]`
