@@ -13,4 +13,4 @@ Regex is more or less a universal format, which means the solutions for almost a
 Within LiveCode, a regex pattern is passed as a parameter to match and replace functions:
 - [`matchText()`](matchText()) confirms a match is present and can return capture groups 
 - [`replaceText()`](replaceText()) returns a string where a pattern has been replaced with a string literal
-- [`matchChunk()`](matchChunk()) Returns the start and end offsets for matched patterns
+- [`matchChunk()`](matchChunk()) returns the start and end offsets for matched patterns
