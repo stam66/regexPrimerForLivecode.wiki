@@ -1,6 +1,6 @@
 ## Getting into regex
 _Everything in regex is just a char._  
-Some chars that have special meaning: [_metacharacters_](#metacharacters "Metacharacters").  
+Some chars that have special meaning: [_metacharacters_](Metacharacters).  
 Metacharacters can describe character classes, operators, boundaries or modify regex default behaviours.  
 A regex pattern to match can just be a string literal, metacharacters, or any combination of the two.
 
