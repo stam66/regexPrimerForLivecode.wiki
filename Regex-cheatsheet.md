@@ -1,4 +1,3 @@
-## A cheatsheet of regex tokens
 #### [Characters](Character-classes)
 | Token   | Meaning                                               |
 | ------- | ----------------------------------------------------- |
