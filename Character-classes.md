@@ -41,4 +41,4 @@ Notes
 | \\R     | Any line ending (CRLF/LF/any)                         |
 | \\t     | Tab                                                   |
 
-Character class metacharacters are often followed by a repetition metachars (eg `*` for zero or more, `+` for 1 or more, see The section "Repetition" for more detail.
+Character class metacharacters are often followed by a repetition metachars (eg `*` for zero or more, `+` for 1 or more, see [Repetitions](Repetitions) for more detail.
