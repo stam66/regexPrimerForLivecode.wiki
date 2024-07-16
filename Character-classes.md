@@ -18,7 +18,7 @@ Pattern searches can restrict to a few letters, case, digits and so on. `[ ]` de
 A range is described with the metacharacter `-`.  
 Cases sensitive by default.  
 
-Examples  
+Notes  
 - `.` is the "wildcard" sign which means "any char". By default this does not include newline `\n`. The singleLine `s` flag changes this so that `.` matches newLine as well.
 - `[def]` is regex for "a char that is either d, e or f".  
 - `[d-f]` is regex for "a char with the range of letters between (and including) d and f"
