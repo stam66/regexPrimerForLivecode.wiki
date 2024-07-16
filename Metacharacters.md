@@ -10,12 +10,12 @@
 | $    | End of string or line                     | Depending on if `(?m)` flat is set       |
 | \|    | Or                                        |                                        |
 | ( )  | Group values or capture group             | Not inside a [ ]                       |
-| \*   | Matches preceding element 0 or more times |                                        |
-| +    | Matches preceding element 1 or more times |                                        |
+| \*   | Matches preceding element 0 or more times | Greedy operator                        |
+| +    | Matches preceding element 1 or more times | Greedy operator                        |
 | ?    | Matches preceding element 0 or 1 times    |                                        |
 | { }  | Replication                               |                                        |
 | -    | Indicates a range                         |                                        |
-| #  | comment                                   | Only if `(?x)` flag is set               |
+| #  | comment                                   | if `(?x)` flag is set or within comment group|
 
 `\` is always a meta-character.  The meta-characters listed below need to be escaped with a `\` if used to match text.
 Other chars are meta-characters just _sometimes_, otherwise are considered string literals.
