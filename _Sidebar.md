@@ -1,9 +1,10 @@
 # Sections
+###  - [Regex cheatsheet](Regex-cheatsheet)
+
 ### [Regex](Home)
  - [Resources](resources)
  - [Getting into regex](getting-into-regex)
  - [Metacharacters](Metacharacters)
- - [Regex cheatsheet](Regex-cheatsheet)
  - [Character classes](Character-classes)
  - [Repetitions](Repetitions)
  - [Groups](Groups)
