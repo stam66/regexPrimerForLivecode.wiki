@@ -2,7 +2,7 @@
 Regex is a string that describes a specific _pattern_ of text. LiveCode supports a limited version of regex with built-in functions.
 This primer is not an in-depth tutorial; it covers the basics for effectively using regex with LiveCode.
 
-Regex can appear impenetrable because of its shorthand nature. For example, [a post on StackOverFlow](https://stackoverflow.com/questions/201323/how-can-i-validate-an-email-address-using-a-regular-expression) suggests the below as best regex to validate an email by the RFC 5322 standard, and it’s breathtaking - but it covers every conceivable permutation of a valid email, including using an IP address as the server part:
+Regex can appear impenetrable because of its shorthand nature. For example, [a post on StackOverFlow](https://stackoverflow.com/questions/201323/how-can-i-validate-an-email-address-using-a-regular-expression) suggests the below as best regex to validate an email by the RFC 5322 standard, and it’s eye-watering - because it covers every conceivable permutation of a _valid_ email, including using an IP address as the server part:
 
 ```(?:[a-z0-9!#$%&'*+/=?^_\`{|}~-]+(?:\.[a-z0-9!#$%&'*+/=?^_`{|}~-]+)*|"(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21\x23-\x5b\x5d-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])*")@(?:(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z0-9](?:[a-z0-9-]*[a-z0-9])?|\[(?:(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9]))\.){3}(?:(2(5[0-5]|[0-4][0-9])|1[0-9][0-9]|[1-9]?[0-9])|[a-z0-9-]*[a-z0-9]:(?:[\x01-\x08\x0b\x0c\x0e-\x1f\x21-\x5a\x53-\x7f]|\\[\x01-\x09\x0b\x0c\x0e-\x7f])+)\])```
 
