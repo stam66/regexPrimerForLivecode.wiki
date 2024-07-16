@@ -37,5 +37,5 @@ Source text:
 > music.mp4  
 > manual.pdf  
 
-To match PDF file names the regex would be `.+\.pdf` which is regex for 1 or more chars, followed by a ".", followed by "PDF".
-Note that with PCRE regex as in LiveCode, only the first match is returned (other flavours have a 'global match' mode. See
+To match PDF file names the regex would be `.+\.pdf` which is regex for 1 or more chars, followed by a "." followed by "PDF".
+Note that with PCRE regex as in LiveCode, only the first match is returned - other flavours have a 'global match' mode which returns all matches. See [GlobalMatch workaround](https://github.com/stam66/regexPrimerForLivecode/wiki/Character-class-examples/GlobalMatch-workaround)
