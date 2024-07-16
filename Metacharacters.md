@@ -1,11 +1,5 @@
 ## Metacharacters
 
-`\` is always a meta-character.  The meta-characters listed below need to be escaped with a `\` if used to match text.
-Other chars are meta-characters just _sometimes_, otherwise are considered string literals.
-
-The following tables lists all of them, summarises their use, and where to use. In some cases, their meaning varies depending on various pattern modifiers that alter the default behaviours - see the Flags / Modifiers section.
-
-
 | Char | Meaning                                   | Comment                                |
 | ---- | ----------------------------------------- | -------------------------------------- |
 | \\   | Escape the next character                 | Always, except when escaped by another |
@@ -23,6 +17,8 @@ The following tables lists all of them, summarises their use, and where to use. 
 | -    | Indicates a range                         |                                        |
 | #  | comment                                   | Only if `(?x)` flag is set               |
 
+`\` is always a meta-character.  The meta-characters listed below need to be escaped with a `\` if used to match text.
+Other chars are meta-characters just _sometimes_, otherwise are considered string literals.
 
+The following tables lists all of them, summarises their use, and where to use. In some cases, their meaning varies depending on various pattern modifiers that alter the default behaviours - see the Flags / Modifiers section.
 
-See [full cheatsheet](regex-cheatsheet)
