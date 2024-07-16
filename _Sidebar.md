@@ -1,6 +1,4 @@
 # Sections
-### [Regex cheatsheet](Regex-cheatsheet)
-
 ### [Regex](Home)
 - [Resources](resources)
 - [Getting into regex](getting-into-regex)
@@ -10,6 +8,8 @@
 - [Groups](Groups)
 - [Lookarounds](Lookarounds)
 - [Flags / Modifiers](Flags)
+### [Regex cheatsheet](Regex-cheatsheet)
+---
 ### [LiveCode handlers](LiveCode-handlers)
 - [matchText()](matchText())
 - [replaceText()](replaceText()) 
