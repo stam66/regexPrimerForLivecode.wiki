@@ -1,5 +1,5 @@
 # Sections
-###  - [Regex cheatsheet](Regex-cheatsheet)
+### [Regex cheatsheet](Regex-cheatsheet)
 
 ### [Regex](Home)
  - [Resources](resources)
