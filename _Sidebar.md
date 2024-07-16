@@ -14,5 +14,5 @@
 - [matchText()](matchText())
 - [replaceText()](replaceText()) 
 - [matchChunk()](matchChunk())
-### LiveCode scripts/workarounds
+### [LiveCodeScript workarounds](LiveCodeScript-workarounds)
 - [Global Match](Global-Match)
