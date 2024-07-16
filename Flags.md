@@ -49,7 +49,7 @@ By default including whitespace within the regex expression is interpreted as `\
   
   
 #### Ungreedy `-U`
-By default, regex is “greedy”, meaning that it will match as many chars as possible within the expression.
+By default, regex is “greedy”, meaning that it will match as many chars as possible within the expression. This changes the behavior of greedy operators (\*, +).
 For example, in the source text  “aaaaaaaaaa”, the regex `a+` (one or more occurrences of ‘a’) will match `aaaaaaaaaa`. 
 
 If made ungreedy: `(?-U)a+` regex will return the _minimum_ number of chars found, and in the above example will match only `a`, the first char found.
