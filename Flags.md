@@ -7,7 +7,7 @@
 | x     | eXtended mode `(?x)` ignores white space in regex    |
 | -U    | Ungreedy mode `(?-U)`                                |
 
-Regex allows changing some flags to modify some default behaviours.  
+Regex allows setting flags to modify default behaviours.  
   
 Flags are typically set at the start of the regex expression with `(? )`, prepending the actual regex but can be used inline as well.
 Multiple modifiers can be included, eg `(?msix)` 
