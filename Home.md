@@ -1,5 +1,6 @@
 ## Introduction
 Regex is a string that describes a specific _pattern_ of text. LiveCode supports a limited version of regex with built-in functions.
+This primer is not an in-depth tutorial; it covers the basics for effectively using regex with LiveCode.
 
 Regex can appear impenetrable because of its shorthand nature. For example, [a post on StackOverFlow](https://stackoverflow.com/questions/201323/how-can-i-validate-an-email-address-using-a-regular-expression) suggests the below as best regex to validate an email by the RFC 5322 standard, and it’s breathtaking - but it covers every conceivable permutation of a valid email, including using an IP address as the server part:
 
