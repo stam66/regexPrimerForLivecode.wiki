@@ -15,4 +15,4 @@
 - [replaceText()](replaceText()) 
 - [matchChunk()](matchChunk())
 ### [LiveCodeScript workarounds](LiveCodeScript-workarounds)
-- [Global Match](Global-Match)
+- [GlobalMatch workaround](GlobalMatch-workaround)
