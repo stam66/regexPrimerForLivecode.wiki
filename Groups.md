@@ -18,7 +18,7 @@ Capturing groups is essential in LiveCode, as these are used to populate optiona
 
 - `(?'name'   )` creates a name reference for a capture group. The group can be referred to with `\k'name'`. In the above example `(?'test'Nothing).*(\k'test')` captures both instances of "Nothing". Synonym for `(?<name>   )`
 
-- `(| )` If a capturing group contains capturing subgroups itself the ID will increment for each. `(| )` prevents this so the ID is only incremented for the parent capture group, eg `(?|(candy)|(kiss)|(berry))` increments the ID by 1 instead of 4.
+- `(?| )` If a capturing group contains capturing subgroups itself the ID will increment for each. `(| )` prevents this so the ID is only incremented for the parent capture group, eg `(?|(candy)|(kiss)|(berry))` increments the ID by 1 instead of 4.
 
 - `(?# )` Any text appearing in this group is ignored in the regex. Another option is enabling the x flag to allow `# comments` but it will also cause the regex engine to ignore space characters.
 
