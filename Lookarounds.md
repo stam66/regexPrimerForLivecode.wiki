@@ -16,7 +16,7 @@ Lookbehinds are of the form `(?< )` with the \< followed by “=“ for positive
 Lookaheads are of the form `(? )` with the “?”  Followed by “=“ for positive and “!” For negative lookahead.  
 
 **Positive lookbehind**: `(?<= )`  
-Example: If the price of a product is `£500` but we want to match the integers only:  ____
+Example: If the price of a product is `£500` but we want to match the integers only:  
 `(?<=£)\d+`  matches `500`. This is regex for:
 -  1 or more (`+`)
 -  digits (`\d`) 
