@@ -29,7 +29,7 @@ Example: if we have a text `££500` and _don’t_ want to match digits preceded
 -  digits `\d` 
 - **not** immediately preceded by “££” `(?<!££)`
 
-These can be combined. If we have a string `££500, £400` and only want to match the values with a single £:
+These can be combined. If we have a string `££500, £400` and only want to match the values with a single £:  
 `(?<!££)(?<=£)\d+`. This matches “400”.
 
 
