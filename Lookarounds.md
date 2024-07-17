@@ -23,7 +23,7 @@ Example: If the price of a product is `£500` but we want to match the integers 
 -  immediately preceeded by “£” `(?<=£)`
 
 **Negative lookbehind**: `(?<! )`
-Example: if we have a text `££500` and _don’t_ want to match digits preceded by `££`: 
+Example: if we have a text `££500` and _don’t_ want to match digits preceded by `££`:  
 `(?<!££)\d+` will avoid matching these digits. This is regex for:
 - 1 or more `+` 
 -  digits `\d` 
