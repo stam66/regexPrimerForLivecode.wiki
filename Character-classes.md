@@ -15,6 +15,7 @@
 | \\D     | A non-digit char                                      |
 
 Examples: [Character class examples](Character-class-examples)  
+
 Pattern searches can restrict to a few letters, case, digits and so on. `[ ]` defines the valid options, `[^ ]` defines invalid options.  
 A range is described with the metacharacter `-`.  
 Cases sensitive by default.  
