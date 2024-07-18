@@ -68,6 +68,7 @@ to match all letters between "e" and "o" inclusive the regex is `[e-o]`
 ### Number range `[0-9]`
 > 0123456789  
 The regex to match number 3 through 7 is `[3-7]`
+To match any digit *except* 3 through 7: `[^3-7]`
 
 ---
 [< back to Character classes](Character-classes)
