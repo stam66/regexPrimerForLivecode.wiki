@@ -1,3 +1,5 @@
+[< back to Character classes](Character-classes)
+
 In the examples below, the source text to match regex to is block-quoted.  
 > This is a source text to make matches in  
 > intended matches are in **bold** type
@@ -64,3 +66,6 @@ to match all letters between "e" and "o" inclusive the regex is `[e-o]`
 ### Number range `[0-9]`
 > 0123456789  
 The regex to match number 3 through 7 is `[3-7]`
+
+---
+[< back to Character classes](Character-classes)
