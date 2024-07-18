@@ -4,6 +4,7 @@
 - [Getting into regex](getting-into-regex)
 - [Metacharacters](Metacharacters)
 - [Character classes](Character-classes)
+  - [Character class examples](Character-class-examples)
 - [Repetitions](Repetitions)
 - [Groups](Groups)
 - [Lookarounds](Lookarounds)
