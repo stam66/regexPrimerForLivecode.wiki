@@ -40,7 +40,9 @@ This means the pattern should match a string where the first 3 chars are not `\n
 > music.mp4  
 > **manual.pdf**  
 
-To match PDF file names the regex would be `.+\.pdf|PDF` which is regex for 1 or more chars, followed by a "." followed by "pdf" or "PDF".
+To match PDF file names the regex would be `.+\.pdf` which is regex for 1 or more chars, followed by a "." followed by "pdf".
+Note that by default regex is case-sensitive, so "Music.PDF" won't match. You can make regex case insensitive by prefixing the expression with the flag `(?i)` (see [Flags](Flags), or you can match 1 of 2 options: `.+\.pdf|.+\.PDF` (the "OR" operator is the pipe `|`)
+
 Note that with PCRE regex as in LiveCode, only the first match is returned - other flavours have a 'global match' mode which returns all matches. See [GlobalMatch workaround](GlobalMatch-workaround)
 
 ---
