@@ -5,7 +5,7 @@ Additionally, matchText() requires capture groups and doesn't report matches, ju
 
 The javascript `\g` functionality can be emulated with the function below, which takes the source text and regex as parameters and returns an array with the value of each captured group, its start char and its end char number.
 
-
+***Note: at present this only works with a single capture group regex***
 ```
 function globalMatch pSource, pRegex
     local tMatchesA, tVarCount, tVar1, tVar2, tSource, tTemp
