@@ -62,7 +62,8 @@ To match only "bar", "bir" and "bur" but not "ber" or "bor" the regex could be `
 ---
 ### Letter range `[a-z]`
 > abcd**efghijklmno**pqrstuvwxyz  
-to match all letters between "e" and "o" inclusive the regex is `[e-o]`
+To match all letters between "e" and "o" inclusive the regex is `[e-o]`  
+To match any letter *except* lowercase "e" through "o" : `[^e-o]`
 
 --- 
 ### Number range `[0-9]`
