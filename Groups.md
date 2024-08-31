@@ -16,13 +16,13 @@ Capturing groups is essential in LiveCode, as these are used to populate optiona
 
 - `(?: )` Non-capturing groups match but do not capture and do not increment the ID.
 
-- `(?#)` Refer to capturing group by the its ID. For example: the first capturing group can be referred to as `(\1)`, the second with `(\2)`, etc, if reused in the regex. For example `(Nothing).*(\1)` captures both occurrences of "Nothing" in the text "Nothing else matches.Nothing."
+- `(?#)` Refer to capturing group by the its ID. For example: the first capturing group can be referred to as `(\1)`, the second with `(\2)`, etc, if reused in the regex. For example `(Nothing).*(\1)` captures both occurrences of "Nothing" in the text "Nothing else matches.Nothing." ***NOT supported by LiveCode***  
 
-- `(?'name'   )` creates a name reference for a capture group. The group can be referred to with `\k'name'`. In the above example `(?'test'Nothing).*(\k'test')` captures both instances of "Nothing". Synonym for `(?<name>   )`
+- `(?'name'   )` creates a name reference for a capture group. The group can be referred to with `\k'name'`. In the above example `(?'test'Nothing).*(\k'test')` captures both instances of "Nothing". Synonym for `(?<name>   )` ***NOT supported by LiveCode***
 
 - `(?| )` If a capturing group contains capturing subgroups itself the ID will increment for each. `(| )` prevents this so the ID is only incremented for the parent capture group, eg `(?|(candy)|(kiss)|(berry))` increments the ID by 1 instead of 4.
 
-- `(?# )` Any text appearing in this group is ignored in the regex. Another option is enabling the x flag to allow `# comments` but it will also cause the regex engine to ignore space characters.
+- `(?# )` Any text appearing in this group is ignored in the regex. Another option is enabling the x flag to allow `# comments` but it will also cause the regex engine to ignore space characters.  
 
 - `(?> )` Atomic group match the longest possible substring in the group and don't allow later backtracking to reevaluate the group. It is not a capturing group. 
 Example: The regular expression `a(bc|b)c` (capturing group) matches `abcc` and `abc`. The regex `a(?>bc|b)c` (atomic group) matches `abcc` but not `abc`.
