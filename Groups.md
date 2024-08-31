@@ -4,9 +4,11 @@
 | (?: )  | Non-capturing group                         |
 | (?# )  | Comment                                     |
 | (?\| ) | Reset duplicate subgroup ID                |
-| (\\# ) | Reference a capture group (# is an integer) |
-| (?'name') | A group referenced by name. 'name' = `\k` |
+| (\\# )** | Reference a capture group (# is an integer) |
+| (?'name')** | A group referenced by name. 'name' = `\k` |
 | (?\> ) | Atomic group                                |
+
+##### ** NOT supported by LiveCode's implementation of PCRE regex  
 
 
 - `( )` Captures part of the full match to be later referred to by ID within the regex or the matches array. IDs start at 1. 
