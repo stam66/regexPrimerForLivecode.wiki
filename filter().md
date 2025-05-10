@@ -1,5 +1,7 @@
 The full syntax is:
+```
 filter [{lines | items | keys | elements} of] <filterSource> {with| without | [not] matching} regex [pattern] <regexPattern> [into <targetContainer>]
+```
 
 Examples (taken from the Dictionary):
 ```
