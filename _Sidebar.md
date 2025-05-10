@@ -15,5 +15,6 @@
 - [matchText()](matchText())
 - [replaceText()](replaceText()) 
 - [matchChunk()](matchChunk())
+- [`filter with(out) regex`](filter())
 ### [LiveCodeScript workarounds](LiveCodeScript-workarounds)
 - [GlobalMatch workaround](GlobalMatch-workaround)
