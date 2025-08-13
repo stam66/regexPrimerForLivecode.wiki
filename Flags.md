@@ -5,7 +5,7 @@
 | s     | Singleline mode `(?s)` affects `.`                   |
 | i     | Case insensitive mode `(?i)` affects string literals |
 | x     | eXtended mode `(?x)` ignores white space in regex    |
-| -U    | Ungreedy mode `(?-U)`                                |
+| U    | Ungreedy mode `(?U)`                                |
 
 Regex allows setting flags to modify default behaviours.  
   
@@ -48,8 +48,8 @@ Setting the mode to `(?s)` makes `.` match newlines as well, so the match will s
 By default including whitespace within the regex expression is interpreted as `\s` by the regex engine so if whitespace is included for readability it will make the match fail. Setting the flat `(?x)` changes that so any amount of white space can be included - however if white space (eg space or tab) needs to be detected in this mode, the equivalent metacharacters are needed within the expression, eg `\s` for a whitespace char or `\t` for a tab etc.
   
   
-#### Ungreedy `-U`
+#### Ungreedy `U`
 By default, regex is “greedy”, meaning that it will match as many chars as possible within the expression. This changes the behavior of greedy operators (`*` `+`).
 For example, in the source text  “aaaaaaaaaa”, the regex `a+` (one or more occurrences of ‘a’) will match `aaaaaaaaaa`. 
 
-If made ungreedy: `(?-U)a+` regex will return the _minimum_ number of chars found, and in the above example will match only `a`, the first char found.
+If made ungreedy: `(?U)a+` regex will return the _minimum_ number of chars found, and in the above example will match only `a`, the first char found.
