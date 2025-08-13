@@ -16,7 +16,7 @@ Capturing groups is essential in LiveCode, as these are used to populate optiona
 
 - `(?: )` Non-capturing groups match but do not capture and do not increment the ID.
 
-- `(?#)` Refer to capturing group by the its ID. For example: the first capturing group can be referred to as `(\1)`, the second with `(\2)`, etc, if reused in the regex. For example `(Nothing).*(\1)` captures both occurrences of "Nothing" in the text "Nothing else matches.Nothing." ***NOT supported by LiveCode***  
+- `(\#)` Refer to capturing group by the its ID. For example: the first capturing group can be referred to as `(\1)`, the second with `(\2)`, etc, if reused in the regex. For example `(Nothing).*(\1)` captures both occurrences of "Nothing" in the text "Nothing else matches.Nothing." ***NOT supported by LiveCode***  
 
 - `(?'name'   )` creates a name reference for a capture group. The group can be referred to with `\k'name'`. In the above example `(?'test'Nothing).*(\k'test')` captures both instances of "Nothing". Synonym for `(?<name>   )` ***NOT supported by LiveCode***
 
